@@ -8,16 +8,56 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="assets/css/all.css">
     <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: auto;
+        }
+
+        .tabcontent {
+            display: block;
+            height: auto;
+            min-height: 1px;
+            overflow: visible;
+        }
+
+        .cs-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 1px;
+            width: 100%;
+        }
+
+        .cs-item {
+            flex: 0 1 auto;
+            max-width: 100%;
+            height: auto;
+            min-height: 1px;
+            overflow: visible;
+        }
+
+        .cs-picture-group {
+            display: block;
+            height: auto;
+            min-height: 1px;
+        }
+
         .cs-picture {
             display: block;
             width: 100%;
             max-width: 100%;
+            height: auto;
+            min-height: 1px;
             overflow: hidden;
         }
 
         .cs-picture a {
             display: block;
             width: 100%;
+            height: auto;
         }
 
         .cs-picture img {
@@ -27,19 +67,6 @@
             max-width: 100%;
             -webkit-transform: translateZ(0);
             transform: translateZ(0);
-        }
-
-        .cs-gallery {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: flex-start;
-        }
-
-        .cs-item {
-            flex: 0 1 auto;
-            max-width: 100%;
-            overflow: visible;
         }
     </style>
 </head>
