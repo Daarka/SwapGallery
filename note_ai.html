@@ -1,0 +1,28 @@
+<!-- ainote.html — injected wherever the AINote button/modal should appear -->
+<div align="center" style="padding-right: 10px; padding-left: 10px;">
+  <button class="DescriptionButton"
+          data-bs-toggle="modal"
+          data-bs-target="#AINote"
+          style="padding: 3px; padding-left: 10px; padding-right: 10px; background: var(--sidebarColor); color: var(--Raspberry); backdrop-filter: blur(1px); margin-left: 0px; bottom: 0; left: 0; position: unset; font-weight: bold; margin:0px;">
+    Click here for a note regarding AI images!
+  </button>
+</div>
+
+<div class="modal fade" id="AINote" tabindex="-1" aria-labelledby="AINoteLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="AINoteLabel">About AI-Generated Art</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="cs-item2" align="center">
+          <!-- Replace this placeholder text with your actual AINote content. -->
+          <b>Some moodboards in this gallery may include AI-generated imagery.</b>
+          <br><br>
+          Please refer to the original artist's post for details on which pieces were AI-assisted and how they were created. If you have questions about a specific entry, use the contact form linked in the Instagram note to reach out.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
