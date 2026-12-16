@@ -169,8 +169,10 @@ body {
     flex-wrap: wrap;
     justify-content: center;
     align-items: flex-start;
-    gap: 0;
+    gap: 10px;
     z-index: 1;
+    padding-left: 10px;
+    padding-right: 10px;
     max-width: 100%;
     min-height: 1px;
 }
@@ -182,7 +184,7 @@ body {
     display: inline-grid;
     aspect-ratio: 1 / 0.52;
     width: 100%;
-    max-width: 560px;
+    /*max-width: 99%; */
     height: auto;
     min-height: 1px;
     padding: 1vw;
