@@ -182,8 +182,8 @@ body {
     justify-content: center;
     display: inline-grid;
     aspect-ratio: 1 / 0.52;
-    width: 100%;
-    min-width: 100%;
+    /*width: 100%;
+    min-width: 100%;*/
     min-width: 100%;
     height: auto;
     min-height: 1px;
