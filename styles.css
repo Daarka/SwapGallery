@@ -184,6 +184,7 @@ body {
     aspect-ratio: 1 / 0.52;
     width: 100%;
     /*max-width: 562px; */
+    min-width: 100%;
     height: auto;
     min-height: 1px;
     padding: 1vw;
