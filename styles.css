@@ -171,7 +171,7 @@ body {
     align-items: flex-start;
     gap: 10px;
     z-index: 1;
-    padding-left: 25px; 
+    padding-left: 25px;
     padding-right: 25px;
     min-height: 1px;
 }
@@ -183,7 +183,7 @@ body {
     display: inline-grid;
     aspect-ratio: 1 / 0.52;
     width: 100%;
-    /*max-width: 562px; */
+    min-width: 100%;
     min-width: 100%;
     height: auto;
     min-height: 1px;
@@ -332,7 +332,14 @@ a {
     left: 0;
 }
 
-/* Tablet */
+@media only screen and (max-width: 49.9375rem) {
+    #gallery .cs-item {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
 @media only screen and (min-width: 50rem) {
     #gallery .cs-content {
         text-align: left;
@@ -343,6 +350,10 @@ a {
     #gallery .cs-gallery {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
+    }
+    #gallery .cs-item {
+        width: 100%;
+        max-width: none;
     }
 }
 
