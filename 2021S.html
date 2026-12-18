@@ -1,1167 +1,1276 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href='https://fonts.googleapis.com/css?family=Playpen Sans' rel='stylesheet'>
     <script src="https://kit.fontawesome.com/5b3fd40898.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="stylesOLD.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="assets/css/all.css">
 </head>
-<body>
+<body data-page="2021S">
 <section id="gallery">
 <div class="cs-container">
-<div class="content">
-<div class="cs-content">
-
- <div class="tab">
-  <button class="tablinks"><a href="2026.html"><img src="https://i.gyazo.com/d014c19861d8e04e9d23ccbb3419c8c9.png"></a></button>
-  <button class="tablinks"><a href="2025.html"><img src="https://i.gyazo.com/ea80b06c6db8770fc0df9b799feb540b.png"></a></button>
-  <button class="tablinks"><a href="2024.html"><img src="https://i.gyazo.com/b44334e2bdc97c2d948cea650966daa8.png"></a></button>
-  <button class="tablinks"><a href="2023.html"><img src="https://i.gyazo.com/d3ac56e2855b096e6dfbd01aa9971f54.png"></a></button>
-  <button class="tablinks"><a href="2022.html"><img src="https://i.gyazo.com/4dc7f4235d8d920502ed821b615a499e.png"></a></button>
-  <button class="tablinks"><a href="2021.html"><img src="https://i.gyazo.com/c8a2fe3311946874a184e6a94caa5519.png"></a></button>
-  <button class="active" onclick="openCity(event, '2021S')"id="defaultOpen"><img src="https://i.gyazo.com/e5da83607be19f001d94faafe8b27589.png"></button>
-</div>
-
-<div id="2021S" class="tabcontent">
-
-<div align="center" style="padding-right: 10px; padding-left: 10px;">
-<button class="DescriptionButton" data-modal="IGNote" style="padding: 3px; padding-left: 10px; padding-right: 10px; background: var(--sidebarColor); color: var(--Raspberry); backdrop-filter: blur(1px); margin-left: 0px; bottom: 0; left: 0; position: unset; font-weight: bold; margin:15px;"><i class="fa-brands fa-instagram"></i> Click here to submit a link to a missing Instagram post!</button>
-<div id="IGNote" class="modal">
-         <div class="modal-content">
-          <span class="Noteclose"><span class="closeButton">&times;</span></span>
-            <div class="cs-item2" align="center"><b>Anywhere you see these icons, you can click them to go to the artist's Instagram post featuring those dice! ♡</b>
-            <br><button class="IGButtonMisc"><i class="fa-brands fa-instagram"></i></button>
-            <br>If a post exists on Instagram that we missed, send it our way and we'll add it to the gallery! You can use <a href="https://dicemakersguild.com/#contact" target="SwapGallery" style="color: #782B42; font-weight: bold;">this</a> form to do so!
-            <br><br>
-            Likewise, use that form to let us know if you find any bugs, typos, broken links, or similar errors so we can get them fixed!
-        </div>
-		</div>
-</div>
-    </div>
-
-<div align="center" style="padding-right: 10px; padding-left: 10px;">
-<button class="DescriptionButton" data-modal="AINote" style="padding: 3px; padding-left: 10px; padding-right: 10px; background: var(--sidebarColor); color: var(--Raspberry); backdrop-filter: blur(1px); margin-left: 0px; bottom: 0; left: 0; position: unset; font-weight: bold; margin-bottom:15px;">Click here for a note regarding AI images!</button>
-<div id="AINote" class="modal">
-         <div class="modal-content">
-          <span class="Noteclose"><span class="closeButton">&times;</span></span>
-            <div class="cs-item2" align="left"><b>As of the 2025 swap, we have implemented a strict rule against the use of generative AI imagery in moodboards.</b> Prior to the 2025 swap, you will find some moodboards in these galleries featuring such content; these participants broke no rule, because none existed at the time. We keep these moodboards displayed, despite this change in policy, for the sake of the dice made to go with them, as <i>that</i> is the work of very skilled humans worth celebrating. Seeing how a maker interpreted a moodboard and created dice based off of it is the fun part of browsing these galleries, and participants who made dice for a moodboard containing AI imagery deserve to be a part of that celebration of their very real, very human creation just as much as everyone else.
-            <br>
-            <br>Runners of these swaps (and the Dicemakers Guild as a whole) deeply value and respect human artists; we <i>are</i> human artists! We believe the pushback on generative AI is not only valid, but necessary; this technology has proven harmful to human society, the integrity of creative spaces, and the environment itself. (Articles/posts like <a target="SwapGallery" href="https://www.corralldesign.com/writing/ai-harm-hypocrisy" style="color: #782B42; font-weight: bold;">this</a> or <a target="SwapGallery" href="https://www.instagram.com/p/DPfEY38jle0" style="color: #782B42; font-weight: bold;">this</a> can explain specifics, if you're unfamiliar!)
-            <br>
-            <br>When we know better, we do better; many of us in years past were simply ignorant to the scope of that harm, and learning better has fully redefined what is tolerable. We ask that you browse prior swaps with this in mind, and extend grace to the participants who involved AI content, knowing our standards moving forward have evolved.
-            <br>
-            <br><b>All swaps from 2025 and beyond will uphold an unwavering No-AI policy, with no exceptions.</b> ♡
-        </div>
-		</div>
-</div>
-    </div>
-
-<div class="cs-gallery" align="center">
+<div class="cs-layout-row">
+<!-- Sidebar -->
+<div class="cs-sidebar-col" data-include="sidebar.html"></div>
+<!--------------------------------->
+<div class="cs-content-col">
+<div class="tab-content">
+<div class="tab-pane fade show active" id="year-2021S">
+<!-- Header Notes -->
+<!----><div data-include="note_ig.html"></div>
+<!----><div data-include="note_ai.html"></div>
+<!--<div data-include="note_ongoing.html"></div>-->
+<!--------------------------------->
+<div class="cs-gallery" align="center"><br>
+<!--------------------------------->
 
 <!-- [01]DaarkaArts <- FatexFire.Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/704c9d9b0b166aff78ba44352bc9f6e8.png"><img src="https://i.gyazo.com/ce1595b59e0964ea9673d6a51c25e5be.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DaarkaArts">@DaarkaArts</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SDaarkaArts">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/1046a2ca55e760c65dace41dd5ad8d33.png"><img src="https://i.gyazo.com/d45203d9e13e575009dcac83975d50d8.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FatexFire.Dice">@FatexFire.Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SDaarkaArts" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/704c9d9b0b166aff78ba44352bc9f6e8.png"><img src="https://i.gyazo.com/ce1595b59e0964ea9673d6a51c25e5be.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DaarkaArts">@DaarkaArts</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/1046a2ca55e760c65dace41dd5ad8d33.png"><img src="https://i.gyazo.com/d45203d9e13e575009dcac83975d50d8.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FatexFire.Dice">@FatexFire.Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-01board.webp" target="SwapGallery"><img src="img/21S-01board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/DaarkaArts" target="SwapGallery">@DaarkaArts</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#01">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-01dice.webp" target="SwapGallery"><img src="img/21S-01dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/FatexFire.Dice" target="SwapGallery">@FatexFire.Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=01 tabindex="-1" aria-labelledby="Modal2021SDaarkaArts" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-01board.webp" target="SwapGallery"><img src="img/21S-01board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [01]DaarkaArts <- FatexFire.Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/DaarkaArts" target="SwapGallery">@DaarkaArts</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-01dice.webp" target="SwapGallery"><img src="img/21S-01dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/FatexFire.Dice" target="SwapGallery">@FatexFire.Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[01]DaarkaArts <- FatexFire.Dice -->
 <!-- [02]Dreamy_Dice <- Fernscale --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/faf3d8bd3b199237cbe7f3ad52eabdd2.png"><img src="https://i.gyazo.com/ca123d1a9e9ac74933b1a76e70214e2c.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dreamy_Dice">@Dreamy_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SDreamy_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/91ccc7bb3ae84f6e0f9220165583a5ba.jpg"><img src="https://i.gyazo.com/b498bdb317d32dc911907d5eda565edd.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Fernscale">@Fernscale</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SDreamy_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/faf3d8bd3b199237cbe7f3ad52eabdd2.png"><img src="https://i.gyazo.com/ca123d1a9e9ac74933b1a76e70214e2c.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dreamy_Dice">@Dreamy_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/91ccc7bb3ae84f6e0f9220165583a5ba.jpg"><img src="https://i.gyazo.com/b498bdb317d32dc911907d5eda565edd.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Fernscale">@Fernscale</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-02board.webp" target="SwapGallery"><img src="img/21S-02board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Dreamy_Dice" target="SwapGallery">@Dreamy_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#02">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-02dice.webp" target="SwapGallery"><img src="img/21S-02dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Fernscale" target="SwapGallery">@Fernscale</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=02 tabindex="-1" aria-labelledby="Modal2021SDreamy_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-02board.webp" target="SwapGallery"><img src="img/21S-02board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [02]Dreamy_Dice <- Fernscale --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Dreamy_Dice" target="SwapGallery">@Dreamy_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-02dice.webp" target="SwapGallery"><img src="img/21S-02dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Fernscale" target="SwapGallery">@Fernscale</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[02]Dreamy_Dice <- Fernscale -->
 <!-- [03]TheSunflowerEmporium <- ResinByJeremy --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/6b545331553297717d44cc9a298f5374.jpg"><img src="https://i.gyazo.com/09a80634b544e2d5e9e0dfbdb28b880b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/TheSunflowerEmporium">@TheSunflowerEmporium</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021STheSunflowerEmporium">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/03f98526a75305f74c5912bcfc595095.jpg"><img src="https://i.gyazo.com/32c43b120240443c5d9bcadafe2218f6.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ResinByJeremy">@ResinByJeremy</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021STheSunflowerEmporium" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/6b545331553297717d44cc9a298f5374.jpg"><img src="https://i.gyazo.com/09a80634b544e2d5e9e0dfbdb28b880b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/TheSunflowerEmporium">@TheSunflowerEmporium</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/03f98526a75305f74c5912bcfc595095.jpg"><img src="https://i.gyazo.com/32c43b120240443c5d9bcadafe2218f6.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ResinByJeremy">@ResinByJeremy</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-03board.webp" target="SwapGallery"><img src="img/21S-03board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/TheSunflowerEmporium" target="SwapGallery">@TheSunflowerEmporium</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#03">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-03dice.webp" target="SwapGallery"><img src="img/21S-03dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/ResinByJeremy" target="SwapGallery">@ResinByJeremy</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=03 tabindex="-1" aria-labelledby="Modal2021STheSunflowerEmporium" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-03board.webp" target="SwapGallery"><img src="img/21S-03board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [03]TheSunflowerEmporium <- ResinByJeremy --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/TheSunflowerEmporium" target="SwapGallery">@TheSunflowerEmporium</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-03dice.webp" target="SwapGallery"><img src="img/21S-03dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/ResinByJeremy" target="SwapGallery">@ResinByJeremy</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[03]TheSunflowerEmporium <- ResinByJeremy -->
 <!-- [04]OlympusForgeDice <- MoonStruckDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/a172512c8e3ad6bd3689d699374920f0.png"><img src="https://i.gyazo.com/c2831db60a84b9ffaafc22978ee679a9.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/OlympusForgeDice">@OlympusForgeDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SOlympusForgeDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/596611e60e8ec4e1714ab8856b931f51.jpg"><img src="https://i.gyazo.com/b323880ea38ff25685ee6dd44ff9bca3.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/MoonStruckDice">@MoonStruckDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SOlympusForgeDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/a172512c8e3ad6bd3689d699374920f0.png"><img src="https://i.gyazo.com/c2831db60a84b9ffaafc22978ee679a9.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/OlympusForgeDice">@OlympusForgeDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/596611e60e8ec4e1714ab8856b931f51.jpg"><img src="https://i.gyazo.com/b323880ea38ff25685ee6dd44ff9bca3.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/MoonStruckDice">@MoonStruckDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-04board.webp" target="SwapGallery"><img src="img/21S-04board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/OlympusForgeDice" target="SwapGallery">@OlympusForgeDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#04">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-04dice.webp" target="SwapGallery"><img src="img/21S-04dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/MoonStruckDice" target="SwapGallery">@MoonStruckDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=04 tabindex="-1" aria-labelledby="Modal2021SOlympusForgeDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-04board.webp" target="SwapGallery"><img src="img/21S-04board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [04]OlympusForgeDice <- MoonStruckDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/OlympusForgeDice" target="SwapGallery">@OlympusForgeDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-04dice.webp" target="SwapGallery"><img src="img/21S-04dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/MoonStruckDice" target="SwapGallery">@MoonStruckDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[04]OlympusForgeDice <- MoonStruckDice -->
 <!-- [05]Ravensblood_Studio <- Imaginarium_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/61e3b480411738ac1c90bd957d5e86f4.png"><img src="https://i.gyazo.com/6d2c1bc69738d6ca96b22cf7351cc6af.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ravensblood_Studio">@Ravensblood_Studio</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SRavensblood_Studio">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/bd404f877361793711d087c29531b1f3.jpg"><img src="https://i.gyazo.com/316283fb4a44446c1453013383d55b2d.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Imaginarium_Dice">@Imaginarium_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SRavensblood_Studio" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/61e3b480411738ac1c90bd957d5e86f4.png"><img src="https://i.gyazo.com/6d2c1bc69738d6ca96b22cf7351cc6af.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ravensblood_Studio">@Ravensblood_Studio</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/bd404f877361793711d087c29531b1f3.jpg"><img src="https://i.gyazo.com/316283fb4a44446c1453013383d55b2d.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Imaginarium_Dice">@Imaginarium_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-05board.webp" target="SwapGallery"><img src="img/21S-05board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Ravensblood_Studio" target="SwapGallery">@Ravensblood_Studio</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#05">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-05dice.webp" target="SwapGallery"><img src="img/21S-05dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Imaginarium_Dice" target="SwapGallery">@Imaginarium_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=05 tabindex="-1" aria-labelledby="Modal2021SRavensblood_Studio" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-05board.webp" target="SwapGallery"><img src="img/21S-05board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [05]Ravensblood_Studio <- Imaginarium_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Ravensblood_Studio" target="SwapGallery">@Ravensblood_Studio</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-05dice.webp" target="SwapGallery"><img src="img/21S-05dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Imaginarium_Dice" target="SwapGallery">@Imaginarium_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[05]Ravensblood_Studio <- Imaginarium_Dice -->
 <!-- [06]LycanTracksDice <- DimensionDoorDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/33e3ef066064759645c5c91a9093b3d4-png.jpg"><img src="https://i.gyazo.com/85c08c1d96e7992a336335beabf72da8.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/LycanTracksDice">@LycanTracksDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SLycanTracksDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3d4d19c0a5b26b9184ca4229aa6c08b1.jpg"><img src="https://i.gyazo.com/2c024fa7e1a1ad6799e5b48f64bc9a94.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DimensionDoorDice">@DimensionDoorDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SLycanTracksDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/33e3ef066064759645c5c91a9093b3d4-png.jpg"><img src="https://i.gyazo.com/85c08c1d96e7992a336335beabf72da8.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/LycanTracksDice">@LycanTracksDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3d4d19c0a5b26b9184ca4229aa6c08b1.jpg"><img src="https://i.gyazo.com/2c024fa7e1a1ad6799e5b48f64bc9a94.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DimensionDoorDice">@DimensionDoorDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-06board.webp" target="SwapGallery"><img src="img/21S-06board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/LycanTracksDice" target="SwapGallery">@LycanTracksDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#06">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-06dice.webp" target="SwapGallery"><img src="img/21S-06dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/DimensionDoorDice" target="SwapGallery">@DimensionDoorDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=06 tabindex="-1" aria-labelledby="Modal2021SLycanTracksDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-06board.webp" target="SwapGallery"><img src="img/21S-06board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [06]LycanTracksDice <- DimensionDoorDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/LycanTracksDice" target="SwapGallery">@LycanTracksDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-06dice.webp" target="SwapGallery"><img src="img/21S-06dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/DimensionDoorDice" target="SwapGallery">@DimensionDoorDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[06]LycanTracksDice <- DimensionDoorDice -->
 <!-- [07]MoonStruckDice <- Ravensblood_Studio --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/a2c5dc9d2876a1990b1bc1d1bd74b735-png.jpg"><img src="https://i.gyazo.com/9689e9897748af803f529675ab9ae26d.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/MoonStruckDice">@MoonStruckDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SMoonStruckDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/79de363e45a43098a4dfd23d3df1c1bc.jpg"><img src="https://i.gyazo.com/19eb176beab47022f491491ad7f00f01.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ravensblood_Studio">@Ravensblood_Studio</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SMoonStruckDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/a2c5dc9d2876a1990b1bc1d1bd74b735-png.jpg"><img src="https://i.gyazo.com/9689e9897748af803f529675ab9ae26d.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/MoonStruckDice">@MoonStruckDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/79de363e45a43098a4dfd23d3df1c1bc.jpg"><img src="https://i.gyazo.com/19eb176beab47022f491491ad7f00f01.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ravensblood_Studio">@Ravensblood_Studio</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-07board.webp" target="SwapGallery"><img src="img/21S-07board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/MoonStruckDice" target="SwapGallery">@MoonStruckDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#07">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-07dice.webp" target="SwapGallery"><img src="img/21S-07dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Ravensblood_Studio" target="SwapGallery">@Ravensblood_Studio</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=07 tabindex="-1" aria-labelledby="Modal2021SMoonStruckDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-07board.webp" target="SwapGallery"><img src="img/21S-07board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [07]MoonStruckDice <- Ravensblood_Studio --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/MoonStruckDice" target="SwapGallery">@MoonStruckDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-07dice.webp" target="SwapGallery"><img src="img/21S-07dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Ravensblood_Studio" target="SwapGallery">@Ravensblood_Studio</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[07]MoonStruckDice <- Ravensblood_Studio -->
 <!-- [08]Golden.Light.Dice <- KittyClacksDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/8fdea58131865c1f6e19ec24646eabe0-png.jpg"><img src="https://i.gyazo.com/6e8d9aa7c915584c3cdd5de1af89bb4b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Golden.Light.Dice">@Golden.Light.Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SGolden.Light.Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/179a4d237c8065ab83c1c066bfa9f2e2.jpg"><img src="https://i.gyazo.com/e1ccdd00e38211d403be876985a23d5c.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/KittyClacksDice">@KittyClacksDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SGolden.Light.Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/8fdea58131865c1f6e19ec24646eabe0-png.jpg"><img src="https://i.gyazo.com/6e8d9aa7c915584c3cdd5de1af89bb4b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Golden.Light.Dice">@Golden.Light.Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/179a4d237c8065ab83c1c066bfa9f2e2.jpg"><img src="https://i.gyazo.com/e1ccdd00e38211d403be876985a23d5c.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/KittyClacksDice">@KittyClacksDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-08board.webp" target="SwapGallery"><img src="img/21S-08board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Golden.Light.Dice" target="SwapGallery">@Golden.Light.Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#08">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-08dice.webp" target="SwapGallery"><img src="img/21S-08dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/KittyClacksDice" target="SwapGallery">@KittyClacksDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=08 tabindex="-1" aria-labelledby="Modal2021SGolden.Light.Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-08board.webp" target="SwapGallery"><img src="img/21S-08board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [08]Golden.Light.Dice <- KittyClacksDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Golden.Light.Dice" target="SwapGallery">@Golden.Light.Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-08dice.webp" target="SwapGallery"><img src="img/21S-08dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/KittyClacksDice" target="SwapGallery">@KittyClacksDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[08]Golden.Light.Dice <- KittyClacksDice -->
 <!-- [09]Paradice.Made <- FaerieFire_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3556acabbd63bb7ec9ad68dcfb23ce97.png"><img src="https://i.gyazo.com/3314bca3ab6acc37edada1e188c8261b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Paradice.Made">@Paradice.Made</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SParadice.Made">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/f16a7323c90b7f4ac570acf80976c057.jpg"><img src="https://i.gyazo.com/5cc98bc3df190ffb56b29881f1be8de2.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FaerieFire_Dice">@FaerieFire_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SParadice.Made" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3556acabbd63bb7ec9ad68dcfb23ce97.png"><img src="https://i.gyazo.com/3314bca3ab6acc37edada1e188c8261b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Paradice.Made">@Paradice.Made</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/f16a7323c90b7f4ac570acf80976c057.jpg"><img src="https://i.gyazo.com/5cc98bc3df190ffb56b29881f1be8de2.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FaerieFire_Dice">@FaerieFire_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-09board.webp" target="SwapGallery"><img src="img/21S-09board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Paradice.Made" target="SwapGallery">@Paradice.Made</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#09">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-09dice.webp" target="SwapGallery"><img src="img/21S-09dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/FaerieFire_Dice" target="SwapGallery">@FaerieFire_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=09 tabindex="-1" aria-labelledby="Modal2021SParadice.Made" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-09board.webp" target="SwapGallery"><img src="img/21S-09board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [09]Paradice.Made <- FaerieFire_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Paradice.Made" target="SwapGallery">@Paradice.Made</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-09dice.webp" target="SwapGallery"><img src="img/21S-09dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/FaerieFire_Dice" target="SwapGallery">@FaerieFire_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[09]Paradice.Made <- FaerieFire_Dice -->
 <!-- [10]DimensionDoorDice <- OlympusForgeDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/91b13930dc62fd5938c494e1e5d10f89-png.jpg"><img src="https://i.gyazo.com/487b984af1f4925de66fe2b1aa7eed84.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DimensionDoorDice">@DimensionDoorDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SDimensionDoorDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/56bf3cdd2ae5eb53c9d3c067eb1f44b7.jpg"><img src="https://i.gyazo.com/796f870537eed9466526ee4ea8cdb68e.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/OlympusForgeDice">@OlympusForgeDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SDimensionDoorDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/91b13930dc62fd5938c494e1e5d10f89-png.jpg"><img src="https://i.gyazo.com/487b984af1f4925de66fe2b1aa7eed84.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DimensionDoorDice">@DimensionDoorDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/56bf3cdd2ae5eb53c9d3c067eb1f44b7.jpg"><img src="https://i.gyazo.com/796f870537eed9466526ee4ea8cdb68e.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/OlympusForgeDice">@OlympusForgeDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-10board.webp" target="SwapGallery"><img src="img/21S-10board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/DimensionDoorDice" target="SwapGallery">@DimensionDoorDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#10">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-10dice.webp" target="SwapGallery"><img src="img/21S-10dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/OlympusForgeDice" target="SwapGallery">@OlympusForgeDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=10 tabindex="-1" aria-labelledby="Modal2021SDimensionDoorDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-10board.webp" target="SwapGallery"><img src="img/21S-10board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [10]DimensionDoorDice <- OlympusForgeDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/DimensionDoorDice" target="SwapGallery">@DimensionDoorDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-10dice.webp" target="SwapGallery"><img src="img/21S-10dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/OlympusForgeDice" target="SwapGallery">@OlympusForgeDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[10]DimensionDoorDice <- OlympusForgeDice -->
 <!-- [11]KittyClacksDice <- Dreamy_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2515a8f05343cc460fe9137d5d76113a.jpg"><img src="https://i.gyazo.com/c43c70164c22b1f117072ee09977bbdb.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/KittyClacksDice">@KittyClacksDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SKittyClacksDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/5f7780348b1be20ef349c135540e00f7.png"><img src="https://i.gyazo.com/c7c2ca0e27333da8cf7ca968eb5630d7.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dreamy_Dice">@Dreamy_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SKittyClacksDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2515a8f05343cc460fe9137d5d76113a.jpg"><img src="https://i.gyazo.com/c43c70164c22b1f117072ee09977bbdb.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/KittyClacksDice">@KittyClacksDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/5f7780348b1be20ef349c135540e00f7.png"><img src="https://i.gyazo.com/c7c2ca0e27333da8cf7ca968eb5630d7.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dreamy_Dice">@Dreamy_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-11board.webp" target="SwapGallery"><img src="img/21S-11board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/KittyClacksDice" target="SwapGallery">@KittyClacksDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#11">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-11dice.webp" target="SwapGallery"><img src="img/21S-11dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Dreamy_Dice" target="SwapGallery">@Dreamy_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=11 tabindex="-1" aria-labelledby="Modal2021SKittyClacksDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-11board.webp" target="SwapGallery"><img src="img/21S-11board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [11]KittyClacksDice <- Dreamy_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/KittyClacksDice" target="SwapGallery">@KittyClacksDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-11dice.webp" target="SwapGallery"><img src="img/21S-11dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Dreamy_Dice" target="SwapGallery">@Dreamy_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[11]KittyClacksDice <- Dreamy_Dice -->
 <!-- [12]Normal_Human_Dice <- StrawbebeArts --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/00aac1ecb05d609d1ccd9dda410bac5a.png"><img src="https://i.gyazo.com/b86cb848e1598645e7f6de8b0633beaf.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Normal_Human_Dice">@Normal_Human_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SNormal_Human_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2ec0611ae7ca06e4e8d53199ff46ed59.jpg"><img src="https://i.gyazo.com/8c5e2bd8586ab816187c0d25f8038a65.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/StrawbebeArts">@StrawbebeArts</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SNormal_Human_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/00aac1ecb05d609d1ccd9dda410bac5a.png"><img src="https://i.gyazo.com/b86cb848e1598645e7f6de8b0633beaf.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Normal_Human_Dice">@Normal_Human_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2ec0611ae7ca06e4e8d53199ff46ed59.jpg"><img src="https://i.gyazo.com/8c5e2bd8586ab816187c0d25f8038a65.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/StrawbebeArts">@StrawbebeArts</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-12board.webp" target="SwapGallery"><img src="img/21S-12board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Normal_Human_Dice" target="SwapGallery">@Normal_Human_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#12">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-12dice.webp" target="SwapGallery"><img src="img/21S-12dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/StrawbebeArts" target="SwapGallery">@StrawbebeArts</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=12 tabindex="-1" aria-labelledby="Modal2021SNormal_Human_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-12board.webp" target="SwapGallery"><img src="img/21S-12board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [12]Normal_Human_Dice <- StrawbebeArts --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Normal_Human_Dice" target="SwapGallery">@Normal_Human_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-12dice.webp" target="SwapGallery"><img src="img/21S-12dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/StrawbebeArts" target="SwapGallery">@StrawbebeArts</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[12]Normal_Human_Dice <- StrawbebeArts -->
 <!-- [13]Dicekraft <- TheSunflowerEmporium --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/db7734e3e1e07de5894aa4aa45600af4-png.jpg"><img src="https://i.gyazo.com/526f94c42bc9044a5eaa791aa90a76f7.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dicekraft">@Dicekraft</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SDicekraft">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/9f0669b2a2a6b8a06c13eb037a5cf4bf.jpg"><img src="https://i.gyazo.com/502d82814f86ab4362eebd6e93f6b770.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/TheSunflowerEmporium">@TheSunflowerEmporium</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SDicekraft" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/thumb/1000/db7734e3e1e07de5894aa4aa45600af4-png.jpg"><img src="https://i.gyazo.com/526f94c42bc9044a5eaa791aa90a76f7.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dicekraft">@Dicekraft</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/9f0669b2a2a6b8a06c13eb037a5cf4bf.jpg"><img src="https://i.gyazo.com/502d82814f86ab4362eebd6e93f6b770.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/TheSunflowerEmporium">@TheSunflowerEmporium</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-13board.webp" target="SwapGallery"><img src="img/21S-13board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Dicekraft" target="SwapGallery">@Dicekraft</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#13">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-13dice.webp" target="SwapGallery"><img src="img/21S-13dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/TheSunflowerEmporium" target="SwapGallery">@TheSunflowerEmporium</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=13 tabindex="-1" aria-labelledby="Modal2021SDicekraft" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-13board.webp" target="SwapGallery"><img src="img/21S-13board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [13]Dicekraft <- TheSunflowerEmporium --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Dicekraft" target="SwapGallery">@Dicekraft</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-13dice.webp" target="SwapGallery"><img src="img/21S-13dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/TheSunflowerEmporium" target="SwapGallery">@TheSunflowerEmporium</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[13]Dicekraft <- TheSunflowerEmporium -->
 <!-- [14]Mirkwood_Dice <- LycanTracksDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/4acdc0b4ede0219575de7e2c0cf5ae46.png"><img src="https://i.gyazo.com/b3cae1f1b9e90b17688d904b965c7810.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Mirkwood_Dice">@Mirkwood_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SMirkwood_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/871d9a713155520bb7c1010e2b082bce.png"><img src="https://i.gyazo.com/1cd56bc54069eb99a4414d49c3efc19e.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/LycanTracksDice">@LycanTracksDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SMirkwood_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/4acdc0b4ede0219575de7e2c0cf5ae46.png"><img src="https://i.gyazo.com/b3cae1f1b9e90b17688d904b965c7810.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Mirkwood_Dice">@Mirkwood_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/871d9a713155520bb7c1010e2b082bce.png"><img src="https://i.gyazo.com/1cd56bc54069eb99a4414d49c3efc19e.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/LycanTracksDice">@LycanTracksDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-14board.webp" target="SwapGallery"><img src="img/21S-14board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Mirkwood_Dice" target="SwapGallery">@Mirkwood_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#14">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-14dice.webp" target="SwapGallery"><img src="img/21S-14dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/LycanTracksDice" target="SwapGallery">@LycanTracksDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=14 tabindex="-1" aria-labelledby="Modal2021SMirkwood_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-14board.webp" target="SwapGallery"><img src="img/21S-14board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [14]Mirkwood_Dice <- LycanTracksDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Mirkwood_Dice" target="SwapGallery">@Mirkwood_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-14dice.webp" target="SwapGallery"><img src="img/21S-14dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/LycanTracksDice" target="SwapGallery">@LycanTracksDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[14]Mirkwood_Dice <- LycanTracksDice -->
 <!-- [15]DiceWitchery <- Paradice.Made --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/7a81633d79031a2535503c7eef58a585.png"><img src="https://i.gyazo.com/b0e167c36a94a908de9c3ab90ce6be76.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DiceWitchery">@DiceWitchery</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SDiceWitchery">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/85dae3959aa02ee8394ee657b0324fc3.jpg"><img src="https://i.gyazo.com/a2ab10fa9cfb8c162b361a5f74a891a3.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Paradice.Made">@Paradice.Made</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SDiceWitchery" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/7a81633d79031a2535503c7eef58a585.png"><img src="https://i.gyazo.com/b0e167c36a94a908de9c3ab90ce6be76.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DiceWitchery">@DiceWitchery</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/85dae3959aa02ee8394ee657b0324fc3.jpg"><img src="https://i.gyazo.com/a2ab10fa9cfb8c162b361a5f74a891a3.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Paradice.Made">@Paradice.Made</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-15board.webp" target="SwapGallery"><img src="img/21S-15board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/DiceWitchery" target="SwapGallery">@DiceWitchery</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#15">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-15dice.webp" target="SwapGallery"><img src="img/21S-15dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Paradice.Made" target="SwapGallery">@Paradice.Made</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=15 tabindex="-1" aria-labelledby="Modal2021SDiceWitchery" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-15board.webp" target="SwapGallery"><img src="img/21S-15board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [15]DiceWitchery <- Paradice.Made --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/DiceWitchery" target="SwapGallery">@DiceWitchery</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-15dice.webp" target="SwapGallery"><img src="img/21S-15dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Paradice.Made" target="SwapGallery">@Paradice.Made</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[15]DiceWitchery <- Paradice.Made -->
 <!-- [16]Ice_Cream_Dice <- Mirkwood_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/7f66b1e143b95f3c7148c961a7b22b87.png"><img src="https://i.gyazo.com/3e2d1e78e9fc55648e5c235447646a28.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ice_Cream_Dice">@Ice_Cream_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SIce_Cream_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/0ea1336365793060fbea60a54e7274dd.jpg"><img src="https://i.gyazo.com/200752d01cd8af8d2244b4dab571a1d1.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Mirkwood_Dice">@Mirkwood_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SIce_Cream_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/7f66b1e143b95f3c7148c961a7b22b87.png"><img src="https://i.gyazo.com/3e2d1e78e9fc55648e5c235447646a28.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ice_Cream_Dice">@Ice_Cream_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/0ea1336365793060fbea60a54e7274dd.jpg"><img src="https://i.gyazo.com/200752d01cd8af8d2244b4dab571a1d1.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Mirkwood_Dice">@Mirkwood_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-16board.webp" target="SwapGallery"><img src="img/21S-16board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Ice_Cream_Dice" target="SwapGallery">@Ice_Cream_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#16">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-16dice.webp" target="SwapGallery"><img src="img/21S-16dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Mirkwood_Dice" target="SwapGallery">@Mirkwood_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=16 tabindex="-1" aria-labelledby="Modal2021SIce_Cream_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-16board.webp" target="SwapGallery"><img src="img/21S-16board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [16]Ice_Cream_Dice <- Mirkwood_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Ice_Cream_Dice" target="SwapGallery">@Ice_Cream_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-16dice.webp" target="SwapGallery"><img src="img/21S-16dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Mirkwood_Dice" target="SwapGallery">@Mirkwood_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[16]Ice_Cream_Dice <- Mirkwood_Dice -->
 <!-- [17]Fernscale <- Normal_Human_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/208bd8bf0363e535c65559efc2dd0b73.png"><img src="https://i.gyazo.com/6d80fac658c47f96d2e5ec08ca5983fb.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Fernscale">@Fernscale</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SFernscale">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/dad1fb10b9ceed82c49719b3a9de1420.jpg"><img src="https://i.gyazo.com/fb7cd16095aeafd99a1dd410a868682d.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Normal_Human_Dice">@Normal_Human_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SFernscale" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/208bd8bf0363e535c65559efc2dd0b73.png"><img src="https://i.gyazo.com/6d80fac658c47f96d2e5ec08ca5983fb.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Fernscale">@Fernscale</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/dad1fb10b9ceed82c49719b3a9de1420.jpg"><img src="https://i.gyazo.com/fb7cd16095aeafd99a1dd410a868682d.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Normal_Human_Dice">@Normal_Human_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-17board.webp" target="SwapGallery"><img src="img/21S-17board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Fernscale" target="SwapGallery">@Fernscale</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#17">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-17dice.webp" target="SwapGallery"><img src="img/21S-17dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Normal_Human_Dice" target="SwapGallery">@Normal_Human_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=17 tabindex="-1" aria-labelledby="Modal2021SFernscale" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-17board.webp" target="SwapGallery"><img src="img/21S-17board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [17]Fernscale <- Normal_Human_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Fernscale" target="SwapGallery">@Fernscale</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-17dice.webp" target="SwapGallery"><img src="img/21S-17dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Normal_Human_Dice" target="SwapGallery">@Normal_Human_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[17]Fernscale <- Normal_Human_Dice -->
 <!-- [18]Imaginarium_Dice <- Ice_Cream_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3c35cd7c7fab272a5226cc3de1e2fec8.png"><img src="https://i.gyazo.com/290482f90773a951b9dbec944d5d5dc1.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Imaginarium_Dice">@Imaginarium_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SImaginarium_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/d75ec7b97016167b91a3bc0f619b158d.png"><img src="https://i.gyazo.com/db78fc55182ee284be5d6454eafdff42.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ice_Cream_Dice">@Ice_Cream_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SImaginarium_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3c35cd7c7fab272a5226cc3de1e2fec8.png"><img src="https://i.gyazo.com/290482f90773a951b9dbec944d5d5dc1.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Imaginarium_Dice">@Imaginarium_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/d75ec7b97016167b91a3bc0f619b158d.png"><img src="https://i.gyazo.com/db78fc55182ee284be5d6454eafdff42.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Ice_Cream_Dice">@Ice_Cream_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-18board.webp" target="SwapGallery"><img src="img/21S-18board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Imaginarium_Dice" target="SwapGallery">@Imaginarium_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#18">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-18dice.webp" target="SwapGallery"><img src="img/21S-18dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Ice_Cream_Dice" target="SwapGallery">@Ice_Cream_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=18 tabindex="-1" aria-labelledby="Modal2021SImaginarium_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-18board.webp" target="SwapGallery"><img src="img/21S-18board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [18]Imaginarium_Dice <- Ice_Cream_Dice --></div>
-
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Imaginarium_Dice" target="SwapGallery">@Imaginarium_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-18dice.webp" target="SwapGallery"><img src="img/21S-18dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Ice_Cream_Dice" target="SwapGallery">@Ice_Cream_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[18]Imaginarium_Dice <- Ice_Cream_Dice -->
 <!-- [19]RotwyrmOddities <- DetectMagicDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/8b4d69027ee7d87e2194dca124a4b6cb.png"><img src="https://i.gyazo.com/e96930ad516a932bfb1e53fc2a7ce831.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/RotwyrmOddities">@RotwyrmOddities</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SRotwyrmOddities">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/b5f274bf27aef9ee7f7ee72df088ef45.jpg"><img src="https://i.gyazo.com/4043d4ccab0ec5af0794c8e3548d0053.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DetectMagicDice">@DetectMagicDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SRotwyrmOddities" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/8b4d69027ee7d87e2194dca124a4b6cb.png"><img src="https://i.gyazo.com/e96930ad516a932bfb1e53fc2a7ce831.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/RotwyrmOddities">@RotwyrmOddities</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/b5f274bf27aef9ee7f7ee72df088ef45.jpg"><img src="https://i.gyazo.com/4043d4ccab0ec5af0794c8e3548d0053.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DetectMagicDice">@DetectMagicDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-19board.webp" target="SwapGallery"><img src="img/21S-19board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/RotwyrmOddities" target="SwapGallery">@RotwyrmOddities</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#19">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-19dice.webp" target="SwapGallery"><img src="img/21S-19dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/DetectMagicDice" target="SwapGallery">@DetectMagicDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=19 tabindex="-1" aria-labelledby="Modal2021SRotwyrmOddities" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-19board.webp" target="SwapGallery"><img src="img/21S-19board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [19]RotwyrmOddities <- DetectMagicDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/RotwyrmOddities" target="SwapGallery">@RotwyrmOddities</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-19dice.webp" target="SwapGallery"><img src="img/21S-19dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/DetectMagicDice" target="SwapGallery">@DetectMagicDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[19]RotwyrmOddities <- DetectMagicDice -->
 <!-- [20]FaerieFire_Dice <- Undead_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/e412dd0faba0d0961ffaedc46de7094d.png"><img src="https://i.gyazo.com/ca2a3556040c124b91c1ea10917a6753.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FaerieFire_Dice">@FaerieFire_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SFaerieFire_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/6e564fb15c7723991f6a530d42023dc2.jpg"><img src="https://i.gyazo.com/cfc3520033ebe57af3d0c5b5181cb2ab.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Undead_Dice">@Undead_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SFaerieFire_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/e412dd0faba0d0961ffaedc46de7094d.png"><img src="https://i.gyazo.com/ca2a3556040c124b91c1ea10917a6753.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FaerieFire_Dice">@FaerieFire_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/6e564fb15c7723991f6a530d42023dc2.jpg"><img src="https://i.gyazo.com/cfc3520033ebe57af3d0c5b5181cb2ab.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Undead_Dice">@Undead_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-20board.webp" target="SwapGallery"><img src="img/21S-20board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/FaerieFire_Dice" target="SwapGallery">@FaerieFire_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#20">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-20dice.webp" target="SwapGallery"><img src="img/21S-20dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Undead_Dice" target="SwapGallery">@Undead_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=20 tabindex="-1" aria-labelledby="Modal2021SFaerieFire_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-20board.webp" target="SwapGallery"><img src="img/21S-20board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [20]FaerieFire_Dice <- Undead_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/FaerieFire_Dice" target="SwapGallery">@FaerieFire_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-20dice.webp" target="SwapGallery"><img src="img/21S-20dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Undead_Dice" target="SwapGallery">@Undead_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[20]FaerieFire_Dice <- Undead_Dice -->
 <!-- [21]StrawbebeArts <- DiceWitchery --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2a969a55410fb7e31b1b935e3fc0d0c1.png"><img src="https://i.gyazo.com/c06c72c0625221a4cc84e8a13e5b3344.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/StrawbebeArts">@StrawbebeArts</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SStrawbebeArts">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/8aa2f787ba0254048578d65fb8fc81d1.jpg"><img src="https://i.gyazo.com/2d09e1924e7a0e74510fbbc4ac365387.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DiceWitchery">@DiceWitchery</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SStrawbebeArts" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2a969a55410fb7e31b1b935e3fc0d0c1.png"><img src="https://i.gyazo.com/c06c72c0625221a4cc84e8a13e5b3344.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/StrawbebeArts">@StrawbebeArts</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/8aa2f787ba0254048578d65fb8fc81d1.jpg"><img src="https://i.gyazo.com/2d09e1924e7a0e74510fbbc4ac365387.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DiceWitchery">@DiceWitchery</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-21board.webp" target="SwapGallery"><img src="img/21S-21board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/StrawbebeArts" target="SwapGallery">@StrawbebeArts</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#21">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-21dice.webp" target="SwapGallery"><img src="img/21S-21dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/DiceWitchery" target="SwapGallery">@DiceWitchery</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=21 tabindex="-1" aria-labelledby="Modal2021SStrawbebeArts" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-21board.webp" target="SwapGallery"><img src="img/21S-21board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [21]StrawbebeArts <- DiceWitchery --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/StrawbebeArts" target="SwapGallery">@StrawbebeArts</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-21dice.webp" target="SwapGallery"><img src="img/21S-21dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/DiceWitchery" target="SwapGallery">@DiceWitchery</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[21]StrawbebeArts <- DiceWitchery -->
 <!-- [22]ArcaneFeyCreations <- Dicekraft --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2b11d1654bd7fc62a63fe46b932b7d5c.png"><img src="https://i.gyazo.com/495cd4eb5fcfbbee88f176c41901e88a.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ArcaneFeyCreations">@ArcaneFeyCreations</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SArcaneFeyCreations">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/89742cc4b9cb4ced143e050caa4b98d3.jpg"><img src="https://i.gyazo.com/ed201555896005d8d45c327e4ab3904c.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dicekraft">@Dicekraft</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SArcaneFeyCreations" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2b11d1654bd7fc62a63fe46b932b7d5c.png"><img src="https://i.gyazo.com/495cd4eb5fcfbbee88f176c41901e88a.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ArcaneFeyCreations">@ArcaneFeyCreations</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/89742cc4b9cb4ced143e050caa4b98d3.jpg"><img src="https://i.gyazo.com/ed201555896005d8d45c327e4ab3904c.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Dicekraft">@Dicekraft</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-22board.webp" target="SwapGallery"><img src="img/21S-22board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/ArcaneFeyCreations" target="SwapGallery">@ArcaneFeyCreations</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#22">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-22dice.webp" target="SwapGallery"><img src="img/21S-22dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Dicekraft" target="SwapGallery">@Dicekraft</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=22 tabindex="-1" aria-labelledby="Modal2021SArcaneFeyCreations" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-22board.webp" target="SwapGallery"><img src="img/21S-22board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [22]ArcaneFeyCreations <- Dicekraft --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/ArcaneFeyCreations" target="SwapGallery">@ArcaneFeyCreations</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-22dice.webp" target="SwapGallery"><img src="img/21S-22dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Dicekraft" target="SwapGallery">@Dicekraft</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[22]ArcaneFeyCreations <- Dicekraft -->
 <!-- [23]Umbra.Dice <- FireboltDice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/80b94babbd7c02db0add81dc5c6e8885.png"><img src="https://i.gyazo.com/d73c5b301254562f8a5d1fa23775f8f2.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Umbra.Dice">@Umbra.Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SUmbra.Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/130d900a84e2c2e1b81053b7f8c2edb5.png"><img src="https://i.gyazo.com/d9a98fc8e1c6e32c23aa219887e32309.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FireboltDice">@FireboltDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SUmbra.Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/80b94babbd7c02db0add81dc5c6e8885.png"><img src="https://i.gyazo.com/d73c5b301254562f8a5d1fa23775f8f2.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Umbra.Dice">@Umbra.Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/130d900a84e2c2e1b81053b7f8c2edb5.png"><img src="https://i.gyazo.com/d9a98fc8e1c6e32c23aa219887e32309.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FireboltDice">@FireboltDice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-23board.webp" target="SwapGallery"><img src="img/21S-23board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Umbra.Dice" target="SwapGallery">@Umbra.Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#23">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-23dice.webp" target="SwapGallery"><img src="img/21S-23dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/FireboltDice" target="SwapGallery">@FireboltDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=23 tabindex="-1" aria-labelledby="Modal2021SUmbra.Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-23board.webp" target="SwapGallery"><img src="img/21S-23board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [23]Umbra.Dice <- FireboltDice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Umbra.Dice" target="SwapGallery">@Umbra.Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-23dice.webp" target="SwapGallery"><img src="img/21S-23dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/FireboltDice" target="SwapGallery">@FireboltDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[23]Umbra.Dice <- FireboltDice -->
 <!-- [24]Undead_Dice <- DaarkaArts --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3420320d3129e042f386ed35374ab867.png"><img src="https://i.gyazo.com/eb0eca7b3e0f7f0fd1fe52d7ed50d050.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Undead_Dice">@Undead_Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SUndead_Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/14878c10892d92947faa91ac20bcf514.png"><img src="https://i.gyazo.com/5cfdc97bb77ffbf47f046d7aeb0afd4a.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DaarkaArts">@DaarkaArts</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SUndead_Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/3420320d3129e042f386ed35374ab867.png"><img src="https://i.gyazo.com/eb0eca7b3e0f7f0fd1fe52d7ed50d050.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Undead_Dice">@Undead_Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/14878c10892d92947faa91ac20bcf514.png"><img src="https://i.gyazo.com/5cfdc97bb77ffbf47f046d7aeb0afd4a.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DaarkaArts">@DaarkaArts</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-24board.webp" target="SwapGallery"><img src="img/21S-24board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/Undead_Dice" target="SwapGallery">@Undead_Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#24">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-24dice.webp" target="SwapGallery"><img src="img/21S-24dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/DaarkaArts" target="SwapGallery">@DaarkaArts</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=24 tabindex="-1" aria-labelledby="Modal2021SUndead_Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-24board.webp" target="SwapGallery"><img src="img/21S-24board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [24]Undead_Dice <- DaarkaArts --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/Undead_Dice" target="SwapGallery">@Undead_Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-24dice.webp" target="SwapGallery"><img src="img/21S-24dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/DaarkaArts" target="SwapGallery">@DaarkaArts</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[24]Undead_Dice <- DaarkaArts -->
 <!-- [25]FireboltDice <- ArcaneFeyCreations --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/fd432978051019e21f16c4d1597f915c.jpg"><img src="https://i.gyazo.com/d68cbfe33115b829d55e7aca1fe8934b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FireboltDice">@FireboltDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SFireboltDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/61e35f783516dcdc9638d4e9008390b4.jpg"><img src="https://i.gyazo.com/7386a200773d4324a489d1b04122143e.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ArcaneFeyCreations">@ArcaneFeyCreations</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SFireboltDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/fd432978051019e21f16c4d1597f915c.jpg"><img src="https://i.gyazo.com/d68cbfe33115b829d55e7aca1fe8934b.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FireboltDice">@FireboltDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/61e35f783516dcdc9638d4e9008390b4.jpg"><img src="https://i.gyazo.com/7386a200773d4324a489d1b04122143e.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ArcaneFeyCreations">@ArcaneFeyCreations</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-25board.webp" target="SwapGallery"><img src="img/21S-25board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/FireboltDice" target="SwapGallery">@FireboltDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#25">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-25dice.webp" target="SwapGallery"><img src="img/21S-25dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/ArcaneFeyCreations" target="SwapGallery">@ArcaneFeyCreations</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=25 tabindex="-1" aria-labelledby="Modal2021SFireboltDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-25board.webp" target="SwapGallery"><img src="img/21S-25board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [25]FireboltDice <- ArcaneFeyCreations --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/FireboltDice" target="SwapGallery">@FireboltDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-25dice.webp" target="SwapGallery"><img src="img/21S-25dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/ArcaneFeyCreations" target="SwapGallery">@ArcaneFeyCreations</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[25]FireboltDice <- ArcaneFeyCreations -->
 <!-- [26]ResinByJeremy <- Imaginarium_Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/146d0a9e1d19573fd070f2234a61d1db.png"><img src="https://i.gyazo.com/dd71d85a1a3fa61d578a9cd273596d85.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ResinByJeremy">@ResinByJeremy</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SResinByJeremy">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/c59cf3d084cfe5d9755315b0fa32367a.jpg"><img src="https://i.gyazo.com/8a2c77b4da60d7e188c2d41b9eefa0c2.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Imaginarium_Dice">@Imaginarium_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SResinByJeremy" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/146d0a9e1d19573fd070f2234a61d1db.png"><img src="https://i.gyazo.com/dd71d85a1a3fa61d578a9cd273596d85.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/ResinByJeremy">@ResinByJeremy</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/c59cf3d084cfe5d9755315b0fa32367a.jpg"><img src="https://i.gyazo.com/8a2c77b4da60d7e188c2d41b9eefa0c2.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Imaginarium_Dice">@Imaginarium_Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-26board.webp" target="SwapGallery"><img src="img/21S-26board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/ResinByJeremy" target="SwapGallery">@ResinByJeremy</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#26">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-26dice.webp" target="SwapGallery"><img src="img/21S-26dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Imaginarium_Dice" target="SwapGallery">@Imaginarium_Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=26 tabindex="-1" aria-labelledby="Modal2021SResinByJeremy" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-26board.webp" target="SwapGallery"><img src="img/21S-26board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [26]ResinByJeremy <- Imaginarium_Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/ResinByJeremy" target="SwapGallery">@ResinByJeremy</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-26dice.webp" target="SwapGallery"><img src="img/21S-26dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Imaginarium_Dice" target="SwapGallery">@Imaginarium_Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[26]ResinByJeremy <- Imaginarium_Dice -->
 <!-- [27]FatexFire.Dice <- Golden.Light.Dice --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/5e9922ba27ae749f1ba23afbcfd9bafa.png"><img src="https://i.gyazo.com/eac790dc375d6bdacb6e8fb8484c1708.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FatexFire.Dice">@FatexFire.Dice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SFatexFire.Dice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/4f0ee7ea648e6b85b3e51155837e7635.jpg"><img src="https://i.gyazo.com/1e7fdc9b8c8a2714ab051232b4941402.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Golden.Light.Dice">@Golden.Light.Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SFatexFire.Dice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/5e9922ba27ae749f1ba23afbcfd9bafa.png"><img src="https://i.gyazo.com/eac790dc375d6bdacb6e8fb8484c1708.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/FatexFire.Dice">@FatexFire.Dice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/4f0ee7ea648e6b85b3e51155837e7635.jpg"><img src="https://i.gyazo.com/1e7fdc9b8c8a2714ab051232b4941402.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/Golden.Light.Dice">@Golden.Light.Dice</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-27board.webp" target="SwapGallery"><img src="img/21S-27board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/FatexFire.Dice" target="SwapGallery">@FatexFire.Dice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#27">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-27dice.webp" target="SwapGallery"><img src="img/21S-27dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Golden.Light.Dice" target="SwapGallery">@Golden.Light.Dice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=27 tabindex="-1" aria-labelledby="Modal2021SFatexFire.Dice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-27board.webp" target="SwapGallery"><img src="img/21S-27board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [27]FatexFire.Dice <- Golden.Light.Dice --></div>
-
-
+			<span class="cs-tag"><a href="https://instagram.com/FatexFire.Dice" target="SwapGallery">@FatexFire.Dice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-27dice.webp" target="SwapGallery"><img src="img/21S-27dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Golden.Light.Dice" target="SwapGallery">@Golden.Light.Dice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[27]FatexFire.Dice <- Golden.Light.Dice -->
 <!-- [28]DetectMagicDice <- RotwyrmOddities --><div class="cs-item" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2471ea895ee5458f8be12862188af242.png"><img src="https://i.gyazo.com/5acebb2b27c1bbfb97daf013d5332f98.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DetectMagicDice">@DetectMagicDice</a></span>
-										<button class="DescriptionButton" data-modal="Modal2021SDetectMagicDice">Details</button>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/6d07909ed24ff931aeeb0fa1364c8afb.jpg"><img src="https://i.gyazo.com/dbc2bf37ea4434c206b9321312ab83d4.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/RotwyrmOddities">@RotwyrmOddities</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-</div><!--MODAL--><div id="Modal2021SDetectMagicDice" class="modal">
-         <div class="modal-content">
-          <span class="close"><span class="closeButton">&times;</span></span>
-        <div class="cs-itemModal" align="left">
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/2471ea895ee5458f8be12862188af242.png"><img src="https://i.gyazo.com/5acebb2b27c1bbfb97daf013d5332f98.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/DetectMagicDice">@DetectMagicDice</a></span>
-                </div>
-                <div class="cs-picture-group">
-                    <picture class="cs-picture">
-                        <a target="SwapGallery" href="https://i.gyazo.com/6d07909ed24ff931aeeb0fa1364c8afb.jpg"><img src="https://i.gyazo.com/dbc2bf37ea4434c206b9321312ab83d4.png"></a>
-                    </picture>
-                    <span class="cs-tag"><a target="SwapGallery" href="https://instagram.com/RotwyrmOddities">@RotwyrmOddities</a></span>
-                </div>
-            <p class="cs-item-text"></p>
-        </div>
-            <div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span></br>
-            <p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p></div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/21S-28board.webp" target="SwapGallery"><img src="img/21S-28board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/DetectMagicDice" target="SwapGallery">@DetectMagicDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#28">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/21S-28dice.webp" target="SwapGallery"><img src="img/21S-28dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/RotwyrmOddities" target="SwapGallery">@RotwyrmOddities</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=28 tabindex="-1" aria-labelledby="Modal2021SDetectMagicDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-28board.webp" target="SwapGallery"><img src="img/21S-28board.webp" loading="lazy" decoding="async"></a>
 		</div>
-<!-- / [28]DetectMagicDice <- RotwyrmOddities --></div>
+			<span class="cs-tag"><a href="https://instagram.com/DetectMagicDice" target="SwapGallery">@DetectMagicDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/21S-28dice.webp" target="SwapGallery"><img src="img/21S-28dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/RotwyrmOddities" target="SwapGallery">@RotwyrmOddities</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p><i>Descriptions were not included in registration prior to the 2022 swap!</i></p>
+	</div></div></div></div>
+</div>
+<!--/[28]DetectMagicDice <- RotwyrmOddities -->
 
 
-</div>
-
-</div>
-
-</div>
-</div>
+<!--------------------------------->
+</div><!-- /.cs-gallery -->
+</div><!-- /#year-2021S -->
+</div><!-- /.tab-content -->
+</div><!-- /.cs-content-col -->
+</div><!-- /.cs-layout-row -->
+</div><!-- /.cs-container -->
 </section>
-</div>
-
-<script src="fa.js"></script>
-<script src="modal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="include.js"></script>
 <script src="tabs.js"></script>
-
 </body>
 </html>
