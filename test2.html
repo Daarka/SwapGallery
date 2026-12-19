@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href='https://fonts.googleapis.com/css?family=Playpen Sans' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/5b3fd40898.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root {
+    --textLight: #782B42;
+    --textLightest: #fff0e7;
+    --textDark: #4B1C2C;
+    --textButton: #fff9f0;
+    --backgroundClear: #FFFFFF00;
+    --backgroundColor: #FFEAC952;
+    --backgroundColorSolid: #f5dbc3;
+    --backgroundopaque: #e0beb0;
+    --backgroundButton: #22171b49;
+    --outlineButton: #22131849;
+    --outlineBrighter: #f89c9649;
+    --shadowColor: #4A1B2B59;
+    --outlineColor: #8b6166;
+    --sidebarColor: #D7947B5E;
+    --sidebarHighlight: #ECCCAF;
+    --sidebarHighlightLess: #ecccaf7c;
+    --Raspberry: #782B42;
+    --Wine: #861919;
+    --Blush: #f8dfd9;
+    --textBrown: #66302c;
+    /* 31px - 49px */
+    --textsizeBig: clamp(1.9375rem, 3.9vw, 3.0625rem);
+    --textsizeReg: 1rem;
+    --sectionPadding: 0px;
+    --sidebarWidth: 100px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Playpen Sans";
+    background-color: transparent;
+}
+*, *:before, *:after {
+    box-sizing: border-box;
+}
+
+.cs-title {
+    font-size: var(--textsizeBig);
+    font-weight: 900;
+    line-height: 1.2em;
+    text-align: inherit;
+    max-width: 43.75rem;
+    margin: 0 0 1rem 0;
+    color: var(--textLight);
+    position: relative;
+}
+.cs-text {
+    font-size: var(--textsizeReg);
+    line-height: 1.5em;
+    text-align: inherit;
+    width: 100%;
+    max-width: 40.625rem;
+    margin: 0;
+    color: var(--textDark);
+}
+
+/* ==========================================================================
+   Sidebar
+   ========================================================================== */
+#gallery {
+    padding: var(--sectionPadding);
+    background-color: var(--backgroundClear);
+    overflow: visible;
+    position: relative;
+    height: 100%;
+}
+
+/* The outer row that holds sidebar + content */
+#gallery .cs-layout-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    min-height: 100vh;
+    margin: 0;
+    width: 100%;
+}
+
+/* Sidebar column */
+#gallery .cs-sidebar-col {
+    flex: 0 0 var(--sidebarWidth);
+    max-width: var(--sidebarWidth);
+    padding: 0;
+    /* keeps the column full-height in the flex row */
+    align-self: stretch;
+}
+
+/* The .tab itself */
+.tab {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--textDark);
+    background-color: var(--sidebarColor);
+    width: 100%;
+    min-height: 100%;
+    height: auto;
+    z-index: 1;
+}
+
+.tab button {
+    display: block;
+    background-color: inherit;
+    color: var(--textDark);
+    padding: 10px 0px;
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 17px;
+}
+
+.tab button:hover {
+    background-color: var(--sidebarHighlightLess);
+}
+
+.tab button.active,
+.tab .nav-link.active {
+    background-color: var(--sidebarHighlight);
+    color: var(--textDark);
+    border-color: transparent;
+}
+
+/* Main content column */
+#gallery .cs-content-col {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0;
+}
+
+#gallery .cs-container {
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height: 100%;
+}
+#gallery .cs-content {
+    text-align: center;
+    width: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+#gallery .cs-title {
+    max-width: 25ch;
+    margin: 0;
+}
+
+/* Bootstrap tab pane — ensure it's laid out as before */
+#gallery .tab-content {
+    width: 100%;
+}
+#gallery .tab-pane {
+    width: 100%;
+}
+
+/* ==========================================================================
+   Gallery items
+   ========================================================================== */
+#gallery .cs-gallery {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    z-index: 1;
+    padding-left: 25px;
+    padding-right: 25px;
+    min-height: 1px;
+}
+
+#gallery .cs-item {
+    background-color: var(--backgroundColor);
+    box-shadow: 0 0 8px 2px var(--shadowColor);
+    justify-content: center;
+    display: inline-grid;
+    aspect-ratio: 1 / 0.52;
+    /*width: 100%;
+    min-width: 100%;*/
+    min-width: 100%;
+    height: auto;
+    min-height: 1px;
+    padding: 1vw;
+    padding-left: 1vw;
+    padding-bottom: 0vw;
+    margin-top: 0.75vw;
+    margin-right: 0.25vw;
+    border-radius: 16px;
+    column-gap: 8px;
+    row-gap: 1vw;
+    overflow: visible;
+}
+
+/* Modal version */
+#gallery .cs-itemModal {
+    background-color: var(--backgroundColor);
+    box-shadow: 0 0 8px 2px var(--shadowColor);
+    justify-content: center;
+    display: inline-grid;
+    aspect-ratio: 1 / 0.52;
+    width: 100%; 
+    max-width: 100%;
+    padding: 1vw;
+    padding-left: 1vw;
+    padding-bottom: 0vw;
+    margin-top: 0.75vw;
+    margin-right: 0.25vw;
+    border-radius: 16px;
+    column-gap: 8px;
+    row-gap: 1vw;
+}
+
+#gallery .cs-item2 {
+    background-color: var(--backgroundColorSolid);
+    box-shadow: 0 0 8px 2px var(--shadowColor);
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+    padding-left: 2.5vw;
+    padding-right: 2.5vw;
+    padding-bottom: 1.9vw;
+    padding-top: 1.9vw;
+    margin-top: 0.75vw;
+    margin-right: 0.25vw;
+    border-radius: 16px;
+    column-gap: 8px;
+    row-gap: 1vw;
+    line-height: 1rem;
+    font-family: Arial;
+}
+
+#gallery .cs-item-text {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: 'Playpen Sans';
+    line-height: 1.2em;
+    margin: 0;
+    color: var(--textLight);
+    grid-column: span 2;
+}
+
+#gallery .cs-picture-group {
+    overflow: hidden;
+    border-radius: 1rem;
+    grid-column: span 1;
+    position: relative;
+    box-shadow: 0 0 0px 2px var(--outlineColor);
+    aspect-ratio: 2 / 1.25;
+    height: 100%;
+    width: 100%;
+    display: block;
+    min-height: 1px;
+}
+#gallery .cs-picture {
+    width: 100%;
+    height: 100%;
+    display: block;
+    overflow: hidden;
+}
+#gallery .cs-picture a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+#gallery .cs-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+}
+
+/* Floating tag */
+#gallery .cs-tag {
+    font-size: 0.875rem;
+    line-height: 1.3em;
+    font-family: 'Arial';
+    padding: 0.15rem 0.35rem;
+    background: var(--backgroundButton);
+    color: var(--textLightest);
+    border: 1px solid var(--outlineButton);
+    border-radius: 1.875rem;
+    backdrop-filter: blur(8px);
+    position: absolute;
+    top: 0.4rem;
+    left: 0.95rem;
+    margin-left: -10px;
+    transform: none;
+}
+
+a {
+    color: var(--textButton);
+    text-decoration: none;
+}
+
+/* Moodboard versions */
+#gallery .cs-moodboarditem {
+    background-color: none;
+    justify-content: center;
+    display: inline-grid;
+    aspect-ratio: 1;
+    width: 100%;
+    max-width: 270px;
+    margin: -3;
+    margin-top: -5;
+}
+#gallery .cs-moodboardpicture-group {
+    overflow: hidden;
+    position: relative;
+    aspect-ratio: 1;
+    height: 100%;
+    width: 100%;
+}
+#gallery .cs-moodboardpicture {
+    display: block;
+}
+#gallery .cs-moodboardpicture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+@media only screen and (max-width: 49.9375rem) {
+    #gallery .cs-item {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+    #gallery .cs-picture-group {
+        height: auto;
+        aspect-ratio: 2 / 1.25;
+    }
+}
+
+@media only screen and (min-width: 50rem) {
+    #gallery .cs-content {
+        text-align: left;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+    #gallery .cs-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #gallery .cs-item {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+/* ==========================================================================
+   Bootstrap Modal
+   ========================================================================== */
+.modal-content {
+    background-color: var(--backgroundopaque);
+    border: 1px solid var(--outlineButton);
+    border-radius: 1.875rem;
+    font-size: 0.95rem;
+    color: var(--textDark);
+    padding: 0px;
+    width: 100%; 
+}
+.modal-backdrop.show {
+    background-color: var(--backgroundButton);
+    opacity: 0.85;
+}
+.modal-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.modal-body {
+    padding-top: 0.5rem;
+}
+.btn-close {
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 0px;
+  background: var(--Raspberry);
+  color: var(--Blush);
+  z-index: 1;
+  opacity: 1;
+}
+
+.btn-close a:hover {
+  color: var(--Raspberry);
+}
+
+/* ==========================================================================
+   Buttons / tags
+   ========================================================================== */
+#gallery .cs-tagButton {
+    font-size: 1rem;
+    line-height: 1.3em;
+    font-family: 'Playpen Sans';
+    padding: 0.15rem 0.35rem;
+    background: var(--backgroundopaque);
+    color: var(--textBrown);
+    border: 1px solid var(--backgroundopaque);
+    border-radius: 1.875rem;
+    backdrop-filter: blur(8px);
+    position: absolute;
+    transform: none;
+}
+
+.DescriptionButton {
+    font-size: 0.875rem;
+    line-height: 1.3em;
+    font-family: 'Playpen Sans';
+    padding: 0.15rem 0.35rem;
+    background: #782b421c;
+    color: var(--textLightest);
+    border: 1px solid var(--outlineBrighter);
+    border-radius: 1.875rem;
+    backdrop-filter: blur(8px);
+    position: absolute;
+    bottom: 0.4rem;
+    left: 0.95rem;
+    margin-left: -10px;
+    transform: none;
+}
+
+.IGButton {
+    font-size: 2rem;
+    line-height: 1.3em;
+    font-family: 'Playpen Sans';
+    padding: 0.15rem 0.35rem;
+    background: none;
+    border: none;
+    position: absolute;
+    bottom: 0.1em;
+    left: 0.75rem;
+    margin-left: -10px;
+    transform: none;
+    color: var(--textLightest);
+    text-shadow: 0 0 7px var(--Raspberry), 0 0 5px var(--textDark);
+}
+
+.IGButtonMisc {
+    font-size: 3rem;
+    line-height: 1.3em;
+    font-family: 'Playpen Sans';
+    padding: 0.15rem 0.35rem;
+    background: none;
+    border: none;
+    position: relative;
+    transform: none;
+    color: var(--textLightest);
+    text-shadow: 0 0 7px var(--Raspberry), 0 0 5px var(--textDark);
+}
+
+.IGButton a:hover {
+    color: var(--Blush);
+    text-shadow: 0 0 7px var(--Wine), 0 0 5px var(--Wine);
+}
+</style>
+</head>
+<body data-page="test">
+<section id="gallery">
+<div class="cs-container">
+<div class="cs-layout-row">
+<!-- Sidebar -->
+<div class="cs-sidebar-col" data-include="sidebar.html"></div>
+<!--------------------------------->
+<div class="cs-content-col">
+<div class="tab-content">
+<div class="tab-pane fade show active" id="year-test">
+<!--------------------------------->
+<div class="cs-gallery" align="center">
+<!--------------------------------->
+
+<!-- [10]LibbyDoodle <- CypressDice --><div class="cs-item" align="left">
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/26-10board.webp" target="SwapGallery"><img src="img/26-10board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/LibbyDoodle" target="SwapGallery">@LibbyDoodle</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#10">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/26-10dice.webp" target="SwapGallery"><img src="img/26-10dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/CypressDice" target="SwapGallery">@CypressDice</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=10 tabindex="-1" aria-labelledby="Modal2026LibbyDoodle" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/26-10board.webp" target="SwapGallery"><img src="img/26-10board.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/LibbyDoodle" target="SwapGallery">@LibbyDoodle</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/26-10dice.webp" target="SwapGallery"><img src="img/26-10dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/CypressDice" target="SwapGallery">@CypressDice</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p>A shape-shifting starfish creature, trained to duplicate a famous and dangerous figurehead, and discarded when your usefulness ran out... But all you remember is waking up as a small, sparky gnome, rolling on a conveyor belt into an incinerator. Barely escaping with your life, you now take up impossible secret ops missions in the neon shadows as a gifted hacker and grifter. You're known as "Little Miss Get" - but have yet to get the one thing you truly seek: your identity.</p>
+	</div></div></div></div>
+</div>
+<!--/[10]LibbyDoodle <- CypressDice -->
+
+
+<!-- [15]CypressDice <- Ninja_Sylveon --><div class="cs-item" align="left">
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/26-15board.webp" target="SwapGallery"><img src="img/26-15board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/CypressDice" target="SwapGallery">@CypressDice</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#15">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/26-15dice.webp" target="SwapGallery"><img src="img/26-15dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Ninja_Sylveon" target="SwapGallery">@Ninja_Sylveon</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=15 tabindex="-1" aria-labelledby="Modal2026CypressDice" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/26-15board.webp" target="SwapGallery"><img src="img/26-15board.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/CypressDice" target="SwapGallery">@CypressDice</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/26-15dice.webp" target="SwapGallery"><img src="img/26-15dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Ninja_Sylveon" target="SwapGallery">@Ninja_Sylveon</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p>The world seems to stop and take a breath as she stands there, her eyes reflecting the sunset as she watches two hummingbirds dance around the garden. The world is loud, busy, and at many times, too much. So maybe right now, she can stay in this garden, feel the wind, smell the flowers, and watch the hummingbirds. Even if it’s only for a moment.</p>
+	</div></div></div></div>
+</div>
+<!--/[15]CypressDice <- Ninja_Sylveon -->
+
+
+<!-- [01]DaarkaArts <- Fernscale --><div class="cs-item" align="left">
+<div class="cs-picture-group">
+	<div class="cs-picture">
+    <a href="img/26-01board.webp" target="SwapGallery"><img src="img/26-01board.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+    		<a href="https://instagram.com/DaarkaArts" target="SwapGallery">@DaarkaArts</a>
+			</span>
+	<button class="DescriptionButton" data-bs-toggle="modal" data-bs-target="#01">Details</button>
+</div>
+<div class="cs-picture-group">
+	<div class="cs-picture">
+		<a href="img/26-01dice.webp" target="SwapGallery"><img src="img/26-01dice.webp" loading="lazy" decoding="async"></a>
+	</div>
+			<span class="cs-tag">
+				<a href="https://instagram.com/Fernscale" target="SwapGallery">@Fernscale</a></span>
+	</div>
+<p class="cs-item-text"></p>
+</div><!--MODAL--><div class="modal fade" id=01 tabindex="-1" aria-labelledby="Modal2026DaarkaArts" aria-hidden="true">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-body">
+<div class="cs-itemModal" align="left">
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/26-01board.webp" target="SwapGallery"><img src="img/26-01board.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/DaarkaArts" target="SwapGallery">@DaarkaArts</a>
+			</span>
+	</div>
+	<div class="cs-picture-group">
+		<div class="cs-picture">
+			<a href="img/26-01dice.webp" target="SwapGallery"><img src="img/26-01dice.webp" loading="lazy" decoding="async"></a>
+		</div>
+			<span class="cs-tag"><a href="https://instagram.com/Fernscale" target="SwapGallery">@Fernscale</a>
+			</span>
+	</div>
+<p class="cs-item-text"></p>
+</div>
+	<div class="cs-item2" align="left"><span class="cs-tagButton"><b>Moodboard Description</b></span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="float:right;">&times;</button></br></br>
+		<p>An ancient trickster, born of moon and sand and with merciless fire in their veins. The desert’s fever, created by Her to burn away the infection of men in a land not meant for them. An unyielding thorn in their side, clawing spiteful survival out of every force that would see them eradicated, and cheating every gamble with the fools who learn far too late to never listen to the honeyed words of a coyote. At their flanks, spectral green ghosts with the reclaimed skulls of their fallen kin, unwilling to move to any afterlife until they all go together.</p>
+	</div></div></div></div>
+</div>
+<!--/[01]DaarkaArts <- Fernscale -->
+
+
+<!-- [02] --><div class="cs-item" align="left">
+<div class="cs-picture-group"><div class="cs-picture">
+<a href="img/26-02board.webp" target="SwapGallery"><img src="img/26-02board.webp" loading="lazy" decoding="async"></a></div>
+<span class="cs-tag"><a href="" target="SwapGallery">@???</a></span></div>
+<div class="cs-picture-group"><div class="cs-picture">
+<a href="" target="SwapGallery"><img src="assets/wip.webp" loading="lazy" decoding="async"></a></div>
+<span class="cs-tag"><a href="" target="SwapGallery">@???</a></span></div>
+<p class="cs-item-text"></p>
+</div>
+<!--/[02] -->
+
+
+<!--------------------------------->
+</div><!-- /.cs-gallery -->
+</div><!-- /#year-test -->
+</div><!-- /.tab-content -->
+</div><!-- /.cs-content-col -->
+</div><!-- /.cs-layout-row -->
+</div><!-- /.cs-container -->
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="scripts/include.js"></script>
+<script src="scripts/tabs.js"></script>
+</body>
+</html>
