@@ -177,6 +177,27 @@ body {
     min-height: 1px;
 }
 
+#gallery .cs-item {
+    background-color: var(--backgroundColor);
+    box-shadow: 0 0 8px 2px var(--shadowColor);
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    aspect-ratio: 1 / 0.51;
+    width: 100%;
+    height: auto;
+    padding: 1vw;
+    /*padding-top: 1.4vw;*/
+    padding-left: 1vw;
+    padding-bottom: 0;
+    margin-top: 0.75vw;
+    margin-right: 0.25vw;
+    border-radius: 16px;
+    column-gap: 8px;
+    row-gap: 1vw;
+    overflow: visible;
+}
+
 #gallery .cs-item2 {
     background-color: var(--backgroundColorSolid);
     box-shadow: 0 0 8px 2px var(--shadowColor);
@@ -204,26 +225,6 @@ body {
     margin: 0;
     color: var(--textLight);
     grid-column: span 2;
-}
-
-#gallery .cs-item {
-    background-color: var(--backgroundColor);
-    box-shadow: 0 0 8px 2px var(--shadowColor);
-    justify-content: center;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    aspect-ratio: 1 / 0.52;
-    width: 100%;
-    height: auto;
-    padding: 1vw;
-    padding-left: 1vw;
-    padding-bottom: 0vw;
-    margin-top: 0.75vw;
-    margin-right: 0.25vw;
-    border-radius: 16px;
-    column-gap: 8px;
-    row-gap: 1vw;
-    overflow: visible;
 }
 
 #gallery .cs-picture-group {
