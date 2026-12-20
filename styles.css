@@ -473,6 +473,6 @@ a {
 
 .IGButton a:hover {
     color: var(--Blush);
-    text-shadow: 0 0 7px var(--Wine), 0 0 5px var(--Wine);
+    text-shadow: 0 0 7px var(--Raspberry), 0 0 5px var(--Wine);
 }
 
