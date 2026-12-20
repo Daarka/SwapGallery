@@ -37,29 +37,7 @@ body {
     box-sizing: border-box;
 }
 
-.cs-title {
-    font-size: var(--textsizeBig);
-    font-weight: 900;
-    line-height: 1.2em;
-    text-align: inherit;
-    max-width: 43.75rem;
-    margin: 0 0 1rem 0;
-    color: var(--textLight);
-    position: relative;
-}
-.cs-text {
-    font-size: var(--textsizeReg);
-    line-height: 1.5em;
-    text-align: inherit;
-    width: 100%;
-    max-width: 40.625rem;
-    margin: 0;
-    color: var(--textDark);
-}
-
-/* ==========================================================================
-   Sidebar
-   ========================================================================== */
+/* ==  Sidebar  == */
 #gallery {
     padding: var(--sectionPadding);
     background-color: var(--backgroundClear);
@@ -83,11 +61,9 @@ body {
     flex: 0 0 var(--sidebarWidth);
     max-width: var(--sidebarWidth);
     padding: 0;
-    /* keeps the column full-height in the flex row */
     align-self: stretch;
 }
 
-/* The .tab itself */
 .tab {
     display: flex;
     flex-direction: column;
@@ -148,12 +124,6 @@ body {
     align-items: center;
     z-index: 1;
 }
-#gallery .cs-title {
-    max-width: 25ch;
-    margin: 0;
-}
-
-/* Bootstrap tab pane — ensure it's laid out as before */
 #gallery .tab-content {
     width: 100%;
 }
@@ -161,9 +131,7 @@ body {
     width: 100%;
 }
 
-/* ==========================================================================
-   Gallery items
-   ========================================================================== */
+/* invisible column container that holds cs-item */
 #gallery .cs-gallery {
     width: 100%;
     display: flex;
@@ -177,6 +145,7 @@ body {
     min-height: 1px;
 }
 
+/* 1:2 container that holds pair of images */
 #gallery .cs-item {
     background-color: var(--backgroundColor);
     box-shadow: 0 0 8px 2px var(--shadowColor);
@@ -187,7 +156,6 @@ body {
     width: 100%;
     height: auto;
     padding: 1vw;
-    /*padding-top: 1.4vw;*/
     padding-left: 1vw;
     padding-bottom: 0;
     margin-top: 0.75vw;
@@ -198,6 +166,7 @@ body {
     overflow: visible;
 }
 
+/* holds description in the modal */
 #gallery .cs-item2 {
     background-color: var(--backgroundColorSolid);
     box-shadow: 0 0 8px 2px var(--shadowColor);
@@ -254,7 +223,7 @@ body {
     display: block;
 }
 
-/* Floating tag */
+/* @maker tags */
 #gallery .cs-tag {
     font-size: 0.875rem;
     line-height: 1.3em;
@@ -277,35 +246,6 @@ a {
     text-decoration: none;
 }
 
-/* Moodboard versions */
-#gallery .cs-moodboarditem {
-    background-color: none;
-    justify-content: center;
-    display: inline-grid;
-    aspect-ratio: 1;
-    width: 100%;
-    max-width: 270px;
-    margin: -3;
-    margin-top: -5;
-}
-#gallery .cs-moodboardpicture-group {
-    overflow: hidden;
-    position: relative;
-    aspect-ratio: 1;
-    height: 100%;
-    width: 100%;
-}
-#gallery .cs-moodboardpicture {
-    display: block;
-}
-#gallery .cs-moodboardpicture img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    top: 0;
-    left: 0;
-}
 
 @media only screen and (max-width: 49.9375rem) {
     #gallery .cs-item {
@@ -332,11 +272,7 @@ a {
     }
 }
 
-
-
-/* ==========================================================================
-   Bootstrap Modal
-   ========================================================================== */
+/* == Modal  == */
 .modal-content {
     background-color: var(--backgroundopaque);
     border: 1px solid var(--outlineButton);
@@ -357,6 +293,8 @@ a {
 .modal-body {
     padding-top: 0.5rem;
 }
+
+/* Modal "X" to close */
 .btn-close {
   font-size: 1.6rem;
   font-weight: bold;
@@ -371,9 +309,7 @@ a {
   color: var(--Raspberry);
 }
 
-/* ==========================================================================
-   Buttons / tags
-   ========================================================================== */
+/* "Moodboard Description" header text */
 #gallery .cs-tagButton {
     font-size: 1rem;
     line-height: 1.3em;
@@ -388,6 +324,7 @@ a {
     transform: none;
 }
 
+/* "Details" button */
 .DescriptionButton {
     font-size: 0.875rem;
     line-height: 1.3em;
@@ -405,6 +342,7 @@ a {
     transform: none;
 }
 
+/* "View on Instagram" button */
 .IGButton {
     font-size: 2rem;
     line-height: 1.3em;
@@ -421,6 +359,7 @@ a {
     text-shadow: 0 0 7px var(--Raspberry), 0 0 5px var(--textDark);
 }
 
+/* Demo Instagram button in note_ig.html */
 .IGButtonMisc {
     font-size: 3rem;
     line-height: 1.3em;
