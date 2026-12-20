@@ -177,45 +177,6 @@ body {
     min-height: 1px;
 }
 
-#gallery .cs-item {
-    background-color: var(--backgroundColor);
-    box-shadow: 0 0 8px 2px var(--shadowColor);
-    justify-content: center;
-    display: inline-grid;
-    aspect-ratio: 1 / 0.52;
-    min-width: 100%;
-    height: auto;
-    min-height: 1px;
-    padding: 1vw;
-    padding-left: 1vw;
-    padding-bottom: 0vw;
-    margin-top: 0.75vw;
-    margin-right: 0.25vw;
-    border-radius: 16px;
-    column-gap: 8px;
-    row-gap: 1vw;
-    overflow: visible;
-}
-
-/* Modal version */
-#gallery .cs-itemModal {
-    background-color: var(--backgroundColor);
-    box-shadow: 0 0 8px 2px var(--shadowColor);
-    justify-content: center;
-    display: inline-grid;
-    aspect-ratio: 1 / 0.52;
-    width: 100%; 
-    max-width: 100%;
-    padding: 1vw;
-    padding-left: 1vw;
-    padding-bottom: 0vw;
-    margin-top: 0.75vw;
-    margin-right: 0.25vw;
-    border-radius: 16px;
-    column-gap: 8px;
-    row-gap: 1vw;
-}
-
 #gallery .cs-item2 {
     background-color: var(--backgroundColorSolid);
     box-shadow: 0 0 8px 2px var(--shadowColor);
@@ -276,6 +237,7 @@ body {
     display: block;
     min-width: 0;
 }
+
 #gallery .cs-picture a {
     display: block;
     width: 100%;
